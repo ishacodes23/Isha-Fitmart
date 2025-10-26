@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://kit.fontawesome.com/add5bfa3f7.js" crossorigin="anonymous"></script>
+
+</head>
+
+<body>
+  <script src="script.js" defer></script>
+  <section id="header">
+    <a href="#"><img src="assets/hercules logo.png" class="logo" alt="LOGO"></a>
+    <div>
+      <ul id="navbar">
+        <li id="search-li">
+          <input type="text" placeholder="Search products..." id="search-bar">
+          <button id="search-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </li>
+        <li><a href="index.html">Home</a></li>
+        <li class="has-dropdown">
+          <a href="shop.html" class="active">Shop</a>
+          <ul class="dropdown">
+            <li><a href="shop.html">All Products</a></li>
+            <li><a href="shop.html?cat=equipment">Equipments</a></li>
+            <li><a href="shop.html?cat=supplements">Supplements</a></li>
+            <li><a href="shop.html?cat=apparel">Apparel</a></li>
+            <li><a href="shop.html?cat=accessories">Accessories</a></li>
+          </ul>
+        </li>
+        <li><a href="contact.html">Contact</a></li>
+  <li id="lg-bag"><a href="cart.html"><i class="fa-solid fa-bag-shopping"></i></a></li>
+  <li id="lg-login"><a href="login.html" id="login-link"><i class="fa-solid fa-user"></i> Login</a></li>
+        <a href="#" id="close"><i class="fa-solid fa-xmark"></i></a>
+      </ul>
+
+    </div>
+    <div id="mobile">
+      <a href="cart.html"><i class="fa-solid fa-bag-shopping"></i></a>
+
+      <a href="#" id="bar"><i class="fa-solid fa-bars"></i></a>
+    </div>
+  </section>
+  <section id="Page-header">
+
+    <h2>#StayActive</h2>
+    <p>Save more with coupons & up to 70% off!</p>
+
+  </section>
+
+  
+
+  <section id="product1" class="section-p1">
+    <div class="pro-container">
+
+      <!-- <div class="pro" onclick="window.location.href='sproduct.html'">
+        <img src="assets/TMA60.png" alt="">
+        <div class="des">
+          <span>TREADMILL</span>
+          <h5>TMA60</h5>
+          <div class="star">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <h4>Rs 169000</h4>
+        </div>
+        <a href="#"><i class="fa-solid fa-cart-shopping" id="cart"></i></a>
+      </div>
+
+
+      <div class="pro">
+        <img src="assets/elp70.png" alt="">
+        <div class="des">
+          <span>ELLIPTICAL</span>
+          <h5>ELP70</h5>
+          <div class="star">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <h4>Rs 370000</h4>
+        </div>
+        <a href="#"><i class="fa-solid fa-cart-shopping" id="cart"></i></a>
+      </div>
+
+
+      <div class="pro">
+        <img src="assets/rbp70.png" alt="">
+        <div class="des">
+          <span>RECUMBENT BIKES</span>
+          <h5>RBP70</h5>
+          <div class="star">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <h4>Rs 290000</h4>
+        </div>
+        <a href="#"><i class="fa-solid fa-cart-shopping" id="cart"></i></a>
+      </div>
+
+
+      <div class="pro">
+        <img src="assets/Flexion-Lat-Pull-Down-Mid-Row.png" alt="">
+        <div class="des">
+          <span>PIN LOADED</span>
+          <h5>FLEXION- LAT PULL DOWN AND MID ROW</h5>
+          <div class="star">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <h4>Rs 275000</h4>
+        </div>
+        <a href="#"><i class="fa-solid fa-cart-shopping" id="cart"></i></a>
+      </div>
+
+
+      <div class="pro">
+        <img src="assets/AR03.png" alt="">
+        <div class="des">
+          <span>PLATE LOADED</span>
+          <h5>ARMOUR - SHOULDER PRESS</h5>
+          <div class="star">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <h4>Rs 300000</h4>
+        </div>
+        <a href="#"><i class="fa-solid fa-cart-shopping" id="cart"></i></a>
+      </div>
+
+
+      <div class="pro">
+        <img src="assets/ECLIPSE.png" alt="">
+        <div class="des">
+          <span>ECLIPSE</span>
+          <h5>SMITH AND FUNCTIONAL TRAINER</h5>
+          <div class="star">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <h4>Rs 150000</h4>
+        </div>
+        <a href="#"><i class="fa-solid fa-cart-shopping" id="cart"></i></a>
+      </div>
+
+
+      <div class="pro">
+        <img src="assets/FUSION.png" alt="">
+        <div class="des">
+          <span>FUSION</span>
+          <h5>45 DEGREE INCLINE SQUAT</h5>
+          <div class="star">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <h4>Rs 200000</h4>
+        </div>
+        <a href="#"><i class="fa-solid fa-cart-shopping" id="cart"></i></a>
+      </div>
+
+
+      <div class="pro">
+        <img src="assets/WAVE.png" alt="">
+        <div class="des">
+          <span>WAVE</span>
+          <h5>INCLINE BENCH</h5>
+          <div class="star">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <h4>Rs 120000</h4>
+        </div>
+        <a href="#"><i class="fa-solid fa-cart-shopping" id="cart"></i></a>
+      </div>
+
+
+      <div class="pro">
+        <img src="assets/ubs90.png" alt="">
+        <div class="des">
+          <span>UBS90</span>
+          <h5>UPRIGHT BIKE</h5>
+          <div class="star">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <h4>Rs 756000</h4>
+        </div>
+        <a href="#"><i class="fa-solid fa-cart-shopping" id="cart"></i></a>
+      </div>
+
+
+      <div class="pro">
+        <img src="assets/LEGEXTENSION.png" alt="">
+        <div class="des">
+          <span>DIO5</span>
+          <h5>LEG EXTENSION</h5>
+          <div class="star">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <h4>Rs 316655</h4>
+        </div>
+        <a href="#"><i class="fa-solid fa-cart-shopping" id="cart"></i></a>
+      </div>
+
+
+      <div class="pro">
+        <img src="assets/HIP ABDUCTION.png" alt="">
+        <div class="des">
+          <span>DI16</span>
+          <h5>HIP ABDUCTION AND ADDUCTION</h5>
+          <div class="star">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <h4>Rs2,999</h4>
+        </div>
+        <a href="#"><i class="fa-solid fa-cart-shopping" id="cart"></i></a>
+      </div>
+
+
+      <div class="pro">
+        <img src="assets/BICEPS CURL.png" alt="">
+        <div class="des">
+          <span>BC06</span>
+          <h5>BICEPS CURL</h5>
+          <div class="star">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <h4>Rs 159640</h4>
+        </div>
+        <a href="#"><i class="fa-solid fa-cart-shopping" id="cart"></i></a>
+      </div>
+
+
+      <div class="pro">
+        <img src="assets/DUMBBELL.png" alt="">
+        <div class="des">
+          <span>DB06</span>
+          <h5>DUMBELLS</h5>
+          <div class="star">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <h4>Rs 20860</h4>
+        </div>
+        <a href="#"><i class="fa-solid fa-cart-shopping" id="cart"></i></a>
+      </div>
+
+
+      <div class="pro">
+        <img src="assets/PLATES.png" alt="">
+        <div class="des">
+          <span>PL06</span>
+          <h5>WEIGHT PLATES</h5>
+          <div class="star">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <h4>Rs 35000</h4>
+        </div>
+        <a href="#"><i class="fa-solid fa-cart-shopping" id="cart"></i></a>
+      </div>
+
+
+      <div class="pro">
+        <img src="assets/BAR.png" alt="">
+        <div class="des">
+          <span>BR06</span>
+          <h5>CURL BARBEL</h5>
+          <div class="star">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <h4>Rs 3020</h4>
+        </div>
+        <a href="#"><i class="fa-solid fa-cart-shopping" id="cart"></i></a>
+      </div>
+
+
+      <div class="pro">
+        <img src="assets/BALL.png" alt="">
+        <div class="des">
+          <span>BL06</span>
+          <h5>MEDICINE BALL</h5>
+          <div class="star">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <h4>Rs 4000</h4>
+        </div>
+        <a href="#"><i class="fa-solid fa-cart-shopping" id="cart"></i></a>
+      </div>
+    </div>
+  </section> -->
+
+
+  <section id="product1" class="section-p1">
+  <div class="pro-container">
+
+  <div class="pro" data-category="equipment" onclick="window.location.href='sproduct.html?id=0'">
+      <img src="assets/TMA60.png" alt="">
+      <div class="des">
+        <span>TREADMILL</span>
+        <h5>TMA60</h5>
+        <h4>Rs 169000</h4>
+      </div>
+      <a href="#" onclick="addToCart(0)"><i class="fa-solid fa-cart-shopping-icon" id="cart"></i></a>
+    </div>
+
+  <div class="pro" data-category="equipment" onclick="window.location.href='sproduct.html?id=1'">
+      <img src="assets/elp70.png" alt="">
+      <div class="des">
+        <span>ELLIPTICAL</span>
+        <h5>ELP70</h5>
+        <h4>Rs 370000</h4>
+      </div>
+      <a href="#" onclick="addToCart(1)"><i class="fa-solid fa-cart-shopping-icon" id="cart"></i></a>
+    </div>
+
+  <div class="pro" data-category="equipment" onclick="window.location.href='sproduct.html?id=2'">
+      <img src="assets/rbp70.png" alt="">
+      <div class="des">
+        <span>RECUMBENT BIKES</span>
+        <h5>RBP70</h5>
+        <h4>Rs 290000</h4>
+      </div>
+      <a href="#" onclick="addToCart(2)"><i class="fa-solid fa-cart-shopping-icon" id="cart"></i></a>
+    </div>
+
+  <div class="pro" data-category="equipment" onclick="window.location.href='sproduct.html?id=3'">
+      <img src="assets/Flexion-Lat-Pull-Down-Mid-Row.png" alt="">
+      <div class="des">
+        <span>PIN LOADED</span>
+        <h5>FLEXION LAT PULL DOWN</h5>
+        <h4>Rs 275000</h4>
+      </div>
+      <a href="#" onclick="addToCart(3)"><i class="fa-solid fa-cart-shopping-icon" id="cart"></i></a>
+    </div>
+
+  <div class="pro" data-category="equipment" onclick="window.location.href='sproduct.html?id=4'">
+      <img src="assets/AR03.png" alt="">
+      <div class="des">
+        <span>PLATE LOADED</span>
+        <h5>ARMOUR SHOULDER PRESS</h5>
+        <h4>Rs 300000</h4>
+      </div>
+      <a href="#" onclick="addToCart(4)"><i class="fa-solid fa-cart-shopping-icon" id="cart"></i></a>
+    </div>
+
+  <div class="pro" data-category="equipment" onclick="window.location.href='sproduct.html?id=5'">
+      <img src="assets/ECLIPSE.png" alt="">
+      <div class="des">
+        <span>ECLIPSE</span>
+        <h5>SMITH AND FUNCTIONAL TRAINER</h5>
+        <h4>Rs 150000</h4>
+      </div>
+      <a href="#" onclick="addToCart(5)"><i class="fa-solid fa-cart-shopping-icon" id="cart"></i></a>
+    </div>
+
+  <div class="pro" data-category="equipment" onclick="window.location.href='sproduct.html?id=6'">
+      <img src="assets/FUSION.png" alt="">
+      <div class="des">
+        <span>FUSION</span>
+        <h5>45 DEGREE INCLINE SQUAT</h5>
+        <h4>Rs 200000</h4>
+      </div>
+      <a href="#" onclick="addToCart(6)"><i class="fa-solid fa-cart-shopping-icon" id="cart"></i></a>
+    </div>
+
+  <div class="pro" data-category="equipment" onclick="window.location.href='sproduct.html?id=7'">
+      <img src="assets/WAVE.png" alt="">
+      <div class="des">
+        <span>WAVE</span>
+        <h5>INCLINE BENCH</h5>
+        <h4>Rs 120000</h4>
+      </div>
+      <a href="#" onclick="addToCart(7)"><i class="fa-solid fa-cart-shopping-icon" id="cart"></i></a>
+    </div>
+
+  <div class="pro" data-category="equipment" onclick="window.location.href='sproduct.html?id=8'">
+      <img src="assets/ubs90.png" alt="">
+      <div class="des">
+        <span>UBS90</span>
+        <h5>UPRIGHT BIKE</h5>
+        <h4>Rs 756000</h4>
+      </div>
+      <a href="#" onclick="addToCart(8)"><i class="fa-solid fa-cart-shopping-icon" id="cart"></i></a>
+    </div>
+
+  <div class="pro" data-category="equipment" onclick="window.location.href='sproduct.html?id=9'">
+      <img src="assets/LEGEXTENSION.png" alt="">
+      <div class="des">
+        <span>DIO5</span>
+        <h5>LEG EXTENSION</h5>
+        <h4>Rs 316655</h4>
+      </div>
+      <a href="#" onclick="addToCart(9)"><i class="fa-solid fa-cart-shopping-icon" id="cart"></i></a>
+    </div>
+
+  <div class="pro" data-category="equipment" onclick="window.location.href='sproduct.html?id=10'">
+      <img src="assets/HIP ABDUCTION.png" alt="">
+      <div class="des">
+        <span>DI16</span>
+        <h5>HIP ABDUCTION AND ADDUCTION</h5>
+        <h4>Rs 2,999</h4>
+      </div>
+      <a href="#" onclick="addToCart(10)"><i class="fa-solid fa-cart-shopping-icon" id="cart"></i></a>
+    </div>
+
+  <div class="pro" data-category="equipment" onclick="window.location.href='sproduct.html?id=11'">
+      <img src="assets/BICEPS CURL.png" alt="">
+      <div class="des">
+        <span>BC06</span>
+        <h5>BICEPS CURL</h5>
+        <h4>Rs 159640</h4>
+      </div>
+      <a href="#" onclick="addToCart(11)"><i class="fa-solid fa-cart-shopping-icon" id="cart"></i></a>
+    </div>
+
+  <div class="pro" data-category="equipment" onclick="window.location.href='sproduct.html?id=12'">
+      <img src="assets/DUMBBELL.png" alt="">
+      <div class="des">
+        <span>DB06</span>
+        <h5>DUMBELLS</h5>
+        <h4>Rs 20860</h4>
+      </div>
+      <a href="#" onclick="addToCart(12)"><i class="fa-solid fa-cart-shopping-icon" id="cart"></i></a>
+    </div>
+
+  <div class="pro" data-category="equipment" onclick="window.location.href='sproduct.html?id=13'">
+      <img src="assets/PLATES.png" alt="">
+      <div class="des">
+        <span>PL06</span>
+        <h5>WEIGHT PLATES</h5>
+        <h4>Rs 35000</h4>
+      </div>
+      <a href="#" onclick="addToCart(13)"><i class="fa-solid fa-cart-shopping-icon" id="cart"></i></a>
+    </div>
+
+  <div class="pro" data-category="equipment" onclick="window.location.href='sproduct.html?id=14'">
+      <img src="assets/BAR.png" alt="">
+      <div class="des">
+        <span>BR06</span>
+        <h5>CURL BARBEL</h5>
+        <h4>Rs 3020</h4>
+      </div>
+      <a href="#" onclick="addToCart(14)"><i class="fa-solid fa-cart-shopping-icon" id="cart"></i></a>
+    </div>
+
+  <div class="pro" data-category="equipment" onclick="window.location.href='sproduct.html?id=15'">
+      <img src="assets/BALL.png" alt="">
+      <div class="des">
+        <span>BL06</span>
+        <h5>MEDICINE BALL</h5>
+        <h4>Rs 4000</h4>
+      </div>
+      <a href="#" onclick="addToCart(15)"><i class="fa-solid fa-cart-shopping-icon" id="cart"></i></a>
+    </div>
+
+    <!-- Supplements (placeholders) -->
+    <div class="pro" data-category="supplements" onclick="window.location.href='sproduct.html?id=16'">
+      <img src="assets/ProteinBleand.jpeg" alt="">
+      <div class="des">
+        <span>SUP01</span>
+        <h5>Protein Blend</h5>
+        <h4>Rs 2500</h4>
+      </div>
+      <a href="#" onclick="addToCart(16)"><i class="fa-solid fa-cart-shopping-icon" id="cart"></i></a>
+    </div>
+
+    <div class="pro" data-category="supplements" onclick="window.location.href='sproduct.html?id=17'">
+      <img src="assets/pre-workout.jpeg" alt="">
+      <div class="des">
+        <span>SUP02</span>
+        <h5>Pre-Workout</h5>
+        <h4>Rs 1800</h4>
+      </div>
+      <a href="#" onclick="addToCart(17)"><i class="fa-solid fa-cart-shopping-icon" id="cart"></i></a>
+    </div>
+
+    <div class="pro" data-category="supplements" onclick="window.location.href='sproduct.html?id=18'">
+      <img src="assets/multivitamin.jpeg" alt="">
+      <div class="des">
+        <span>SUP03</span>
+        <h5>Multivitamin</h5>
+        <h4>Rs 1200</h4>
+      </div>
+      <a href="#" onclick="addToCart(18)"><i class="fa-solid fa-cart-shopping-icon" id="cart"></i></a>
+    </div>
+
+    <!-- Apparel (placeholders) -->
+    <div class="pro" data-category="apparel" onclick="window.location.href='sproduct.html?id=19'">
+      <img src="assets/Performancetee3.png" alt="">
+      <div class="des">
+        <span>AP01</span>
+        <h5>Performance Tee</h5>
+        <h4>Rs 799</h4>
+      </div>
+      <a href="#" onclick="addToCart(19)"><i class="fa-solid fa-cart-shopping-icon" id="cart"></i></a>
+    </div>
+
+    <div class="pro" data-category="apparel" onclick="window.location.href='sproduct.html?id=20'">
+      <img src="assets/shorts.png" alt="">
+      <div class="des">
+        <span>AP02</span>
+        <h5>Training Shorts</h5>
+        <h4>Rs 999</h4>
+      </div>
+      <a href="#" onclick="addToCart(20)"><i class="fa-solid fa-cart-shopping-icon" id="cart"></i></a>
+    </div>
+
+    <div class="pro" data-category="apparel" onclick="window.location.href='sproduct.html?id=21'">
+      <img src="assets/hoodie.png" alt="">
+      <div class="des">
+        <span>AP03</span>
+        <h5>Hoodie</h5>
+        <h4>Rs 1599</h4>
+      </div>
+      <a href="#" onclick="addToCart(21)"><i class="fa-solid fa-cart-shopping-icon" id="cart"></i></a>
+    </div>
+
+    <!-- Accessories (placeholders) -->
+    <div class="pro" data-category="accessories" onclick="window.location.href='sproduct.html?id=22'">
+      <img src="assets/gymgloves.jpeg" alt="">
+      <div class="des">
+        <span>AC01</span>
+        <h5>Gym Gloves</h5>
+        <h4>Rs 499</h4>
+      </div>
+      <a href="#" onclick="addToCart(22)"><i class="fa-solid fa-cart-shopping-icon" id="cart"></i></a>
+    </div>
+
+    <div class="pro" data-category="accessories" onclick="window.location.href='sproduct.html?id=23'">
+      <img src="assets/waterbottle.png" alt="">
+      <div class="des">
+        <span>AC02</span>
+        <h5>Water Bottle</h5>
+        <h4>Rs 299</h4>
+      </div>
+      <a href="#" onclick="addToCart(23)"><i class="fa-solid fa-cart-shopping-icon" id="cart"></i></a>
+    </div>
+
+    <!-- <div class="pro" data-category="accessories" onclick="window.location.href='sproduct.html?id=24'">
+      <img src="assets/resistanceband2.jpeg" alt="">
+      <div class="des">
+        <span>AC03</span>
+        <h5>Resistance Band</h5>
+        <h4>Rs 349</h4>
+      </div>
+      <a href="#" onclick="addToCart(24)"><i class="fa-solid fa-cart-shopping-icon" id="cart"></i></a>
+    </div> -->
+
+  </div>
+</section>
+
+
+
+  <!-- pagination removed per request -->
+
+  <section id="newsletter" class="section-p1 section-m1">
+    <div class="newstext">
+      <h4>Sigh Up For Newsletters</h4>
+      <p>Get E-mail Updates about out latest shop and <span>special offers</span></p>
+    </div>
+    <div class="form">
+      <input type="text" placeholder="Your email address">
+      <button class="normal">Sign Up</button>
+    </div>
+  </section>
+  <footer class="section-p1">
+    <div class="col">
+      <img src="assets/hercules logo.png" alt="">
+      <h4>Contact</h4>
+      <p><strong>Address:</strong> SPIT, Andheri</p>
+      <p><strong>Phone:</strong> +911 9113867821</p>
+      <p><strong>Hours:</strong> +10:00-18:00, Mon - Sat</p>
+      <div class="follow">
+        <h4>Follow us</h4>
+        <div class="icon">
+          <i class="fa-brands fa-facebook"></i>
+          <i class="fa-brands fa-twitter"></i>
+          <i class="fa-brands fa-instagram"></i>
+          <i class="fa-brands fa-pinterest"></i>
+          <i class="fa-brands fa-youtube"></i>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <h4>About</h4>
+      <a href="#">About Us</a>
+      <a href="#">Delivery Information</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms & Conditions</a>
+      <a href="#">Contact Us</a>
+    </div>
+    <div class="col">
+      <h4>My Accout</h4>
+      <a href="#">Sign In</a>
+      <a href="#">View cart</a>
+      <a href="#">My Wishlist</a>
+      <a href="#">Track My Order</a>
+      <a href="#">Help</a>
+    </div>
+    <div class="col install">
+      <h4>Install App</h4>
+      <p>From App Store or Google Play</p>
+      <div class="row">
+        <img src="assets/appstore.jpg" alt="">
+        <img src="assets/playstore.jpg" alt="">
+      </div>
+      <p>Secured Payment Gateways</p>
+      <img src="assets/pay.png" alt="">
+    </div>
+
+
+    <div class="copyright">
+      <p>2025, GIA-Ecommerce Website</p>
+    </div>
+  </footer>
+</body>
+
+</html>
